@@ -8,9 +8,11 @@ Node 20+ and Express only. Data is in memory, so it resets when the server resta
 ```bash
 npm install
 npm start          # http://localhost:3000
-npm test           # all tests
+npm test           # unit tests (same as test:unit)
 npm run test:unit
-npm run test:integration
+npm run test:coverage
+npm run test:api   # needs the app running on http://localhost:3000 (npm start)
+npm run test:e2e   # Playwright UI tests; starts the app itself
 ```
 
 Demo provider logins (seeded, demo only): `alex@salon.test` / `sam@salon.test`, password `password123`.
@@ -29,8 +31,9 @@ src/
   seed.js         Demo data
 public/           Minimal browser UI (vanilla JS)
 tests/
-  unit/           Domain logic
-  integration/    Full HTTP flows against a real app on a random port, with a fixed clock
+  unit/           Domain logic and services, with fake store and fixed clock (Vitest)
+  api/            HTTP tests against the running app on port 3000 (Vitest, JUnit output)
+  e2e/            Browser journeys through the UI (Playwright)
 ```
 
 ### Adding a feature
