@@ -24,7 +24,14 @@ docs/AI_TESTING_COMPARISON.md).
   A1 risk register", then iterated on failures found by running the suite.
   Warren's suites: tests/e2e/bookingJourneys.spec.js (guest journeys) and
   tests/e2e/patronJourneys.spec.js (patron journeys).
-- **Second member** - [name]: [tool and prompts to be added].
+- **Juan Jose Bejarano Herrera** - unit tests: Claude (chat). Prompt: the
+  A3 coverage report plus "write Vitest unit tests for the uncovered code
+  using our existing fakes, naming style and the requirements in
+  ARCHITECTURE.md", then reviewed and run. Files:
+  tests/unit/appointmentManage.test.js, providerService.test.js,
+  settingsService.test.js and login.test.js. Claude was also used to convert
+  Carlos's node:test/chai tests to Vitest and to plan the merge-conflict
+  resolution in A3.
 
 ## 3. Pipeline and analysis
 
