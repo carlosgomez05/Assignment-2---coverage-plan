@@ -8,7 +8,7 @@ for this project.
 
 | What | Tool | How it was prompted |
 |---|---|---|
-| Domain logic (availability, time), repository, services, routes, UI, ARCHITECTURE.md | Claude (Sonnet 5.5), used by Carlos Gomez Guerrero | Layer-by-layer prompts, one per concern (domain, repository, auth, availability/settings, appointments, REST API, UI), each giving the relevant project requirements plus constraints: Node 20 + Express, in-memory store, injectable store and clock for testability, and "list any assumptions you make". Output was reviewed, run and committed per layer (commits dd92b78..5db97a1, 17 Oct). Claude's assumptions were recorded as A1-A8 in ARCHITECTURE.md |
+| Domain logic (availability, time), repository, services, routes, UI, ARCHITECTURE.md | Claude (Sonnet 5.5) and Claude Code (Opus 5.5), used by Carlos Gomez Guerrero | Layer-by-layer prompts, one per concern (domain, repository, auth, availability/settings, appointments, REST API, UI), each giving the relevant project requirements plus constraints: Node 20 + Express, in-memory store, injectable store and clock for testability, and "list any assumptions you make". Output was reviewed, run and committed per layer (commits dd92b78..5db97a1, 17 Oct). Claude's assumptions were recorded as A1-A8 in ARCHITECTURE.md |
 
 All generated code was reviewed by the team, run through the unit/API/UI
 suites, and changed where the tests or requirements showed a problem.
